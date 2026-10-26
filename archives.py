@@ -34,10 +34,17 @@ def looks_like_rar(path):
         return False
 
 
+EXTRA_BIN_DIRS = "/opt/homebrew/bin:/usr/local/bin:/opt/local/bin"   # Homebrew/MacPorts; GUI launches often lack them in PATH
+
+
+def _find_tool(name):
+    return shutil.which(name) or shutil.which(name, path=EXTRA_BIN_DIRS)
+
+
 class ArchiveTool:
     def __init__(self):
-        self.unar = shutil.which("unar")
-        self.lsar = shutil.which("lsar")
+        self.unar = _find_tool("unar")
+        self.lsar = _find_tool("lsar")
 
     @property
     def available(self):

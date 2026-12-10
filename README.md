@@ -171,3 +171,5 @@ The app can tell you when a newer release is published on [GitHub](https://githu
 ## License
 
 The code is released under the [MIT License](LICENSE). The start-up picture is under its own license (CC BY-SA 2.5). The GameBase Amiga data is covered by its own terms, as described in Credits.
+
+If GamebaseAmiga Browser and Player is useful to you, you can support its development on [Ko-fi](https://ko-fi.com/dimfil).
